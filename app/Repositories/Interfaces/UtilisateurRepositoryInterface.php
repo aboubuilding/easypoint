@@ -1,0 +1,10 @@
+<?php
+
+namespace App\Repositories\Interfaces;
+use App\Repositories\Interfaces\BaseRepositoryInterface;
+
+interface UtilisateurRepositoryInterface extends BaseRepositoryInterface
+{
+
+	public function findByEmail(string $email);
+}
